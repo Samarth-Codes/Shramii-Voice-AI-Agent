@@ -1,0 +1,10 @@
+.local/
+.venv/
+.env*
+__pycache__/
+*.py[cod]
+*.log
+.vscode/
+.idea/
+PRIVATE-TRACES.md
+Shramii-source.zip

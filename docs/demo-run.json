@@ -1,0 +1,367 @@
+{
+  "run": "ae33a32be7fa",
+  "day": "2026-12-29",
+  "calls": [
+    {
+      "_id": 52,
+      "run": "ae33a32be7fa",
+      "customer": 1,
+      "key": "7",
+      "reply": "",
+      "decision": {
+        "action": "invalid_key",
+        "reason": "Wrong key. Keep the reservation on hold for retry.",
+        "refill": "",
+        "human": false
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "7",
+        "Invalid key. Please use 1, 2 or 3.",
+        "Wrong key. Keep the reservation on hold for retry."
+      ],
+      "path": [
+        "calling",
+        "decision"
+      ]
+    },
+    {
+      "_id": 53,
+      "run": "ae33a32be7fa",
+      "customer": 2,
+      "key": null,
+      "reply": "",
+      "decision": {
+        "action": "no_answer",
+        "reason": "No answer. Keep the reservation on hold for retry.",
+        "refill": "",
+        "human": false
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "[no answer]",
+        "No answer. Try again later.",
+        "No answer. Keep the reservation on hold for retry."
+      ],
+      "path": [
+        "calling",
+        "decision"
+      ]
+    },
+    {
+      "_id": 54,
+      "run": "ae33a32be7fa",
+      "customer": 3,
+      "key": "1",
+      "reply": "Actually, I will not be home",
+      "details": {
+        "issue": null,
+        "landmark": null,
+        "slot": null,
+        "intent": "away",
+        "urgent": false,
+        "uncertain": false,
+        "question": null
+      },
+      "decision": {
+        "action": "away",
+        "reason": "Customer will be away. Rebook manually.",
+        "refill": "C11 gets T3 at 09:00 as the first eligible waiting customer.",
+        "human": true,
+        "review": "open"
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks. Let's check the details.",
+        "What is the appliance problem, a nearby landmark and your preferred time (09:00, 11:00, 14:00 or 16:00)? / समस्या, पास की पहचान और समय बताइए।",
+        "Actually, I will not be home",
+        "Customer will be away. Rebook manually.",
+        "Flagged for human review."
+      ],
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "human"
+      ]
+    },
+    {
+      "_id": 55,
+      "run": "ae33a32be7fa",
+      "customer": 4,
+      "key": "1",
+      "reply": "Come sometime after lunch, maybe",
+      "details": {
+        "issue": null,
+        "landmark": null,
+        "slot": null,
+        "intent": "visit",
+        "urgent": false,
+        "uncertain": true,
+        "question": null
+      },
+      "decision": {
+        "action": "handoff",
+        "reason": "Time is unclear. Ask for one exact slot.",
+        "refill": "",
+        "human": true,
+        "review": "open"
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks. Let's check the details.",
+        "What is the appliance problem, a nearby landmark and your preferred time (09:00, 11:00, 14:00 or 16:00)? / समस्या, पास की पहचान और समय बताइए।",
+        "Come sometime after lunch, maybe",
+        "Time is unclear. Ask for one exact slot.",
+        "Flagged for human review."
+      ],
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "human"
+      ]
+    },
+    {
+      "_id": 56,
+      "run": "ae33a32be7fa",
+      "customer": 5,
+      "key": "3",
+      "reply": "Washer leaking, near Gate 5, 09:00",
+      "details": {
+        "issue": "Washer leaking",
+        "landmark": "Gate 5",
+        "slot": "09:00",
+        "intent": "visit",
+        "urgent": false,
+        "uncertain": false,
+        "question": null
+      },
+      "decision": {
+        "action": "handoff",
+        "reason": "Requested time is full. Original reservation held for review.",
+        "refill": "",
+        "human": true,
+        "review": "open"
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "3",
+        "Let's find another time.",
+        "What is the appliance problem, a nearby landmark and your preferred time (09:00, 11:00, 14:00 or 16:00)? / समस्या, पास की पहचान और समय बताइए।",
+        "Washer leaking, near Gate 5, 09:00",
+        "Requested time is full. Original reservation held for review.",
+        "Flagged for human review."
+      ],
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "human"
+      ]
+    },
+    {
+      "_id": 57,
+      "run": "ae33a32be7fa",
+      "customer": 6,
+      "key": "1",
+      "reply": "There is a burning smell from the appliance, near Park, 11:00",
+      "details": {
+        "issue": "There is a burning smell from the appliance",
+        "landmark": "Park",
+        "slot": "11:00",
+        "intent": "visit",
+        "urgent": true,
+        "uncertain": false,
+        "question": null
+      },
+      "decision": {
+        "action": "handoff",
+        "reason": "Urgent appliance hazard reported. Escalate immediately.",
+        "refill": "",
+        "human": true,
+        "review": "open"
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks. Let's check the details.",
+        "What is the appliance problem, a nearby landmark and your preferred time (09:00, 11:00, 14:00 or 16:00)? / समस्या, पास की पहचान और समय बताइए।",
+        "There is a burning smell from the appliance, near Park, 11:00",
+        "Urgent appliance hazard reported. Escalate immediately.",
+        "Flagged for human review."
+      ],
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "human"
+      ]
+    },
+    {
+      "_id": 58,
+      "run": "ae33a32be7fa",
+      "customer": 7,
+      "key": "1",
+      "reply": "How much will the repair cost?",
+      "details": {
+        "issue": null,
+        "landmark": null,
+        "slot": null,
+        "intent": "visit",
+        "urgent": false,
+        "uncertain": false,
+        "question": "How much will the repair cost?"
+      },
+      "answer": {
+        "source": null,
+        "answer": "I don't know that from our FAQ or prices. I'll pass it to a person."
+      },
+      "decision": {
+        "action": "handoff",
+        "reason": "No supported answer. A person must handle the question.",
+        "refill": "",
+        "human": true,
+        "review": "open"
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks. Let's check the details.",
+        "What is the appliance problem, a nearby landmark and your preferred time (09:00, 11:00, 14:00 or 16:00)? / समस्या, पास की पहचान और समय बताइए।",
+        "How much will the repair cost?",
+        "I don't know that from our FAQ or prices. I'll pass it to a person.",
+        "No supported answer. A person must handle the question.",
+        "Flagged for human review."
+      ],
+      "path": [
+        "calling",
+        "detail",
+        "rag",
+        "decision",
+        "human"
+      ]
+    },
+    {
+      "_id": 59,
+      "run": "ae33a32be7fa",
+      "customer": 8,
+      "key": "1",
+      "reply": "Do not call me again",
+      "details": {
+        "issue": null,
+        "landmark": null,
+        "slot": null,
+        "intent": "opt_out",
+        "urgent": false,
+        "uncertain": false,
+        "question": null
+      },
+      "decision": {
+        "action": "opt_out",
+        "reason": "Future calls blocked. Review the visit without calling.",
+        "refill": "",
+        "human": true,
+        "review": "open"
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks. Let's check the details.",
+        "What is the appliance problem, a nearby landmark and your preferred time (09:00, 11:00, 14:00 or 16:00)? / समस्या, पास की पहचान और समय बताइए।",
+        "Do not call me again",
+        "Future calls blocked. Review the visit without calling.",
+        "Flagged for human review."
+      ],
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "human"
+      ]
+    },
+    {
+      "_id": 60,
+      "run": "ae33a32be7fa",
+      "customer": 9,
+      "key": "2",
+      "reply": "",
+      "decision": {
+        "action": "cancelled",
+        "reason": "Customer cancelled.",
+        "refill": "C12 gets T3 at 14:00 as the first eligible waiting customer.",
+        "human": false
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "2",
+        "Cancellation requested.",
+        "Customer cancelled."
+      ],
+      "path": [
+        "calling",
+        "decision"
+      ]
+    },
+    {
+      "_id": 61,
+      "run": "ae33a32be7fa",
+      "customer": 10,
+      "key": "1",
+      "reply": "फ्रिज ठंडा नहीं कर रहा, मंदिर के पास, 4 बजे, जाँच शुल्क कितना है?",
+      "details": {
+        "issue": "फ्रिज ठंडा नहीं कर रहा",
+        "landmark": "मंदिर",
+        "slot": "16:00",
+        "intent": "visit",
+        "urgent": false,
+        "uncertain": false,
+        "question": "जाँच शुल्क कितना है?"
+      },
+      "answer": {
+        "source": "PRICE-1",
+        "answer": "जाँच शुल्क ₹299 है। मरम्मत और पुर्जों का खर्च अलग है।"
+      },
+      "decision": {
+        "action": "confirmed",
+        "reason": "Original visit confirmed with T1 at 16:00.",
+        "refill": "",
+        "human": false
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks. Let's check the details.",
+        "What is the appliance problem, a nearby landmark and your preferred time (09:00, 11:00, 14:00 or 16:00)? / समस्या, पास की पहचान और समय बताइए।",
+        "फ्रिज ठंडा नहीं कर रहा, मंदिर के पास, 4 बजे, जाँच शुल्क कितना है?",
+        "जाँच शुल्क ₹299 है। मरम्मत और पुर्जों का खर्च अलग है।",
+        "Original visit confirmed with T1 at 16:00."
+      ],
+      "path": [
+        "calling",
+        "detail",
+        "rag",
+        "decision"
+      ]
+    }
+  ],
+  "schedule": [
+    [
+      "T1",
+      "16:00",
+      "C10"
+    ],
+    [
+      "T3",
+      "09:00",
+      "C11"
+    ],
+    [
+      "T3",
+      "14:00",
+      "C12"
+    ]
+  ]
+}

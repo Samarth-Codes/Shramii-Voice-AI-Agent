@@ -1,0 +1,14 @@
+[
+  {
+    "source": "PRICE-1",
+    "phrases": ["visit fee", "inspection fee", "inspection charge", "visiting charge", "जाँच शुल्क", "जांच शुल्क", "विज़िट फीस"],
+    "en": "The inspection visit is ₹299. Repairs and parts are separate.",
+    "hi": "जाँच शुल्क ₹299 है। मरम्मत और पुर्जों का खर्च अलग है।"
+  },
+  {
+    "source": "PRICE-2",
+    "phrases": ["filter cleaning", "फ़िल्टर सफाई", "फिल्टर की सफाई"],
+    "en": "Basic filter cleaning is ₹150 extra. Parts are excluded.",
+    "hi": "फ़िल्टर की सफाई के लिए ₹150 अतिरिक्त लगते हैं। पुर्जे अलग हैं।"
+  }
+]

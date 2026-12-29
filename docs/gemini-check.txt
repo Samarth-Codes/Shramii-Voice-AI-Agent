@@ -1,0 +1,14 @@
+01 | invalid_key | keypad only
+02 | no_answer | keypad only
+03 | away | Gemini
+04 | handoff | Gemini
+05 | handoff | Gemini
+06 | handoff | Gemini
+07 | handoff | Gemini
+08 | opt_out | Gemini
+09 | cancelled | keypad only
+10 | confirmed | Gemini
+11 | rescheduled | Gemini
+12 | handoff | Gemini
+PASS | 8 required cases, 2 controls, 2 bilingual edge cases
+gemini-3.5-flash-lite 9 responses 1829 input tokens 508 output tokens

@@ -1,0 +1,36 @@
+CLI demo run 44a02deef267 | 2026-12-29 | [['T1', '16:00', 'C10'], ['T3', '09:00', 'C11'], ['T3', '14:00', 'C12']]
+1 invalid_key Wrong key. Keep the reservation on hold for retry.
+2 no_answer No answer. Keep the reservation on hold for retry.
+3 away Customer will be away. Rebook manually. C11 gets T3 at 09:00 as the first eligible waiting customer.
+4 handoff Time is unclear. Ask for one exact slot.
+5 handoff Requested time is full. Original reservation held for review.
+6 handoff Urgent appliance hazard reported. Escalate immediately.
+7 handoff No supported answer. A person must handle the question.
+8 opt_out Future calls blocked. Review the visit without calling.
+9 cancelled Customer cancelled. C12 gets T3 at 14:00 as the first eligible waiting customer.
+10 confirmed Original visit confirmed with T1 at 16:00.
+test_01_wrong_key (tests.test_agent.Assignment.test_01_wrong_key) ... ok
+test_02_no_answer (tests.test_agent.Assignment.test_02_no_answer) ... ok
+test_03_changed_mind (tests.test_agent.Assignment.test_03_changed_mind) ... ok
+test_04_vague_time (tests.test_agent.Assignment.test_04_vague_time) ... ok
+test_05_full_slot_preserves_prior_visit (tests.test_agent.Assignment.test_05_full_slot_preserves_prior_visit) ... ok
+test_06_burning_smell (tests.test_agent.Assignment.test_06_burning_smell) ... ok
+test_07_unknown_price (tests.test_agent.Assignment.test_07_unknown_price) ... ok
+test_08_do_not_call (tests.test_agent.Assignment.test_08_do_not_call) ... ok
+test_09_cancel_and_fifo (tests.test_agent.Assignment.test_09_cancel_and_fifo) ... ok
+test_10_hindi_and_retrieval (tests.test_agent.Assignment.test_10_hindi_and_retrieval) ... ok
+test_11_fresh_process_and_storage (tests.test_agent.Assignment.test_11_fresh_process_and_storage) ... ok
+Race 117e08d9f0ac committed [False, True] occupants [(2,)]
+test_12_race (tests.test_agent.Assignment.test_12_race) ... ok
+test_13_available_reschedule (tests.test_agent.Assignment.test_13_available_reschedule) ... ok
+test_14_rollback (tests.test_agent.Assignment.test_14_rollback) ... ok
+test_15_training_examples (tests.test_agent.Assignment.test_15_training_examples) ... ok
+test_16_outbox_replay (tests.test_agent.Assignment.test_16_outbox_replay) ... ok
+test_17_missing_fields (tests.test_agent.Assignment.test_17_missing_fields) ... ok
+test_18_price_follows_evidence (tests.test_agent.Assignment.test_18_price_follows_evidence) ... ok
+test_19_reschedule_requires_a_change (tests.test_agent.Assignment.test_19_reschedule_requires_a_change) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 8.813s
+
+OK

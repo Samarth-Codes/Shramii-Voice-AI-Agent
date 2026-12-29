@@ -1,0 +1,10 @@
+{"input":"Washer leaking, near Blue Gate, 9 am","output":{"issue":"Washer leaking","landmark":"Blue Gate","slot":"09:00","intent":"visit","urgent":false,"uncertain":false,"question":null}}
+{"input":"फ्रिज खराब है, मंदिर के पास, 4 बजे","output":{"issue":"फ्रिज खराब है","landmark":"मंदिर","slot":"16:00","intent":"visit","urgent":false,"uncertain":false,"question":null}}
+{"input":"How much will the repair cost?","output":{"issue":null,"landmark":null,"slot":null,"intent":"visit","urgent":false,"uncertain":false,"question":"How much will the repair cost?"}}
+{"input":"मशीन से जलने की गंध, स्कूल के पास, 11 बजे","output":{"issue":"मशीन से जलने की गंध","landmark":"स्कूल","slot":"11:00","intent":"visit","urgent":true,"uncertain":false,"question":null}}
+{"input":"Actually, I will not be home","output":{"issue":null,"landmark":null,"slot":null,"intent":"away","urgent":false,"uncertain":false,"question":null}}
+{"input":"मुझे फोन मत कीजिए","output":{"issue":null,"landmark":null,"slot":null,"intent":"opt_out","urgent":false,"uncertain":false,"question":null}}
+{"input":"AC not cooling, near Garden, maybe after lunch","output":{"issue":"AC not cooling","landmark":"Garden","slot":null,"intent":"visit","urgent":false,"uncertain":true,"question":null}}
+{"input":"पंखा खराब है, बैंक के पास, दो बजे","output":{"issue":"पंखा खराब है","landmark":"बैंक","slot":"14:00","intent":"visit","urgent":false,"uncertain":false,"question":null}}
+{"input":"Please cancel the visit","output":{"issue":null,"landmark":null,"slot":null,"intent":"cancel","urgent":false,"uncertain":false,"question":null}}
+{"input":"एसी खराब है, पार्क के पास, सुबह नौ बजे, जाँच शुल्क कितना है?","output":{"issue":"एसी खराब है","landmark":"पार्क","slot":"09:00","intent":"visit","urgent":false,"uncertain":false,"question":"जाँच शुल्क कितना है?"}}

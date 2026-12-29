@@ -1,0 +1,491 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "day": "2026-12-29",
+  "run": "d63389cf9006",
+  "calls": [
+    {
+      "_id": 116,
+      "run": "d63389cf9006",
+      "customer": 1,
+      "key": "7",
+      "reply": "",
+      "decision": {
+        "action": "invalid_key",
+        "reason": "Wrong key. Keep the reservation on hold for retry.",
+        "refill": "",
+        "human": false
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "7",
+        "Invalid key. Please use 1, 2 or 3.",
+        "Wrong key. Keep the reservation on hold for retry."
+      ],
+      "path": [
+        "calling",
+        "decision"
+      ]
+    },
+    {
+      "_id": 117,
+      "run": "d63389cf9006",
+      "customer": 2,
+      "key": null,
+      "reply": "",
+      "decision": {
+        "action": "no_answer",
+        "reason": "No answer. Keep the reservation on hold for retry.",
+        "refill": "",
+        "human": false
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "[no answer]",
+        "No answer. Try again later.",
+        "No answer. Keep the reservation on hold for retry."
+      ],
+      "path": [
+        "calling",
+        "decision"
+      ]
+    },
+    {
+      "_id": 118,
+      "run": "d63389cf9006",
+      "customer": 3,
+      "key": "1",
+      "reply": "Actually, I will not be home",
+      "details": {
+        "issue": null,
+        "landmark": null,
+        "slot": null,
+        "intent": "away",
+        "urgent": false,
+        "uncertain": false,
+        "question": null
+      },
+      "gemini": {
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 197,
+        "output_tokens": 29
+      },
+      "decision": {
+        "action": "away",
+        "reason": "Customer will be away. Rebook manually.",
+        "refill": "C11 gets T3 at 09:00 as the first eligible waiting customer.",
+        "human": true,
+        "review": "open"
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks. Let's check the details.",
+        "What is the appliance problem, a nearby landmark and your preferred time (09:00, 11:00, 14:00 or 16:00)? / समस्या, पास की पहचान और समय बताइए।",
+        "Actually, I will not be home",
+        "Customer will be away. Rebook manually.",
+        "Flagged for human review."
+      ],
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "human"
+      ]
+    },
+    {
+      "_id": 119,
+      "run": "d63389cf9006",
+      "customer": 4,
+      "key": "1",
+      "reply": "Come sometime after lunch, maybe",
+      "details": {
+        "issue": null,
+        "landmark": null,
+        "slot": null,
+        "intent": "visit",
+        "urgent": false,
+        "uncertain": true,
+        "question": null
+      },
+      "gemini": {
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 196,
+        "output_tokens": 52
+      },
+      "decision": {
+        "action": "handoff",
+        "reason": "Time is unclear. Ask for one exact slot.",
+        "refill": "",
+        "human": true,
+        "review": "open"
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks. Let's check the details.",
+        "What is the appliance problem, a nearby landmark and your preferred time (09:00, 11:00, 14:00 or 16:00)? / समस्या, पास की पहचान और समय बताइए।",
+        "Come sometime after lunch, maybe",
+        "Time is unclear. Ask for one exact slot.",
+        "Flagged for human review."
+      ],
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "human"
+      ]
+    },
+    {
+      "_id": 120,
+      "run": "d63389cf9006",
+      "customer": 5,
+      "key": "3",
+      "reply": "Washer leaking, near Gate 5, 09:00",
+      "details": {
+        "issue": "Washer leaking",
+        "landmark": "Gate 5",
+        "slot": "09:00",
+        "intent": "visit",
+        "urgent": false,
+        "uncertain": false,
+        "question": null
+      },
+      "gemini": {
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 205,
+        "output_tokens": 48
+      },
+      "decision": {
+        "action": "handoff",
+        "reason": "Requested time is full. Original reservation held for review.",
+        "refill": "",
+        "human": true,
+        "review": "open"
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "3",
+        "Let's find another time.",
+        "What is the appliance problem, a nearby landmark and your preferred time (09:00, 11:00, 14:00 or 16:00)? / समस्या, पास की पहचान और समय बताइए।",
+        "Washer leaking, near Gate 5, 09:00",
+        "Requested time is full. Original reservation held for review.",
+        "Flagged for human review."
+      ],
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "human"
+      ]
+    },
+    {
+      "_id": 121,
+      "run": "d63389cf9006",
+      "customer": 6,
+      "key": "1",
+      "reply": "There is a burning smell from the appliance, near Park, 11:00",
+      "details": {
+        "issue": "burning smell",
+        "landmark": "Park",
+        "slot": "11:00",
+        "intent": "visit",
+        "urgent": true,
+        "uncertain": false,
+        "question": null
+      },
+      "gemini": {
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 208,
+        "output_tokens": 60
+      },
+      "decision": {
+        "action": "handoff",
+        "reason": "Urgent appliance hazard reported. Escalate immediately.",
+        "refill": "",
+        "human": true,
+        "review": "open"
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks. Let's check the details.",
+        "What is the appliance problem, a nearby landmark and your preferred time (09:00, 11:00, 14:00 or 16:00)? / समस्या, पास की पहचान और समय बताइए।",
+        "There is a burning smell from the appliance, near Park, 11:00",
+        "Urgent appliance hazard reported. Escalate immediately.",
+        "Flagged for human review."
+      ],
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "human"
+      ]
+    },
+    {
+      "_id": 122,
+      "run": "d63389cf9006",
+      "customer": 7,
+      "key": "1",
+      "reply": "How much will the repair cost?",
+      "details": {
+        "issue": null,
+        "landmark": null,
+        "slot": null,
+        "intent": "visit",
+        "urgent": false,
+        "uncertain": false,
+        "question": "How much will the repair cost?"
+      },
+      "gemini": {
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 197,
+        "output_tokens": 59
+      },
+      "answer": {
+        "source": null,
+        "answer": "I don't know that from our FAQ or prices. I'll pass it to a person."
+      },
+      "decision": {
+        "action": "handoff",
+        "reason": "No supported answer. A person must handle the question.",
+        "refill": "",
+        "human": true,
+        "review": "open"
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks. Let's check the details.",
+        "What is the appliance problem, a nearby landmark and your preferred time (09:00, 11:00, 14:00 or 16:00)? / समस्या, पास की पहचान और समय बताइए।",
+        "How much will the repair cost?",
+        "I don't know that from our FAQ or prices. I'll pass it to a person.",
+        "No supported answer. A person must handle the question.",
+        "Flagged for human review."
+      ],
+      "path": [
+        "calling",
+        "detail",
+        "rag",
+        "decision",
+        "human"
+      ]
+    },
+    {
+      "_id": 123,
+      "run": "d63389cf9006",
+      "customer": 8,
+      "key": "1",
+      "reply": "Do not call me again",
+      "details": {
+        "issue": null,
+        "landmark": null,
+        "slot": null,
+        "intent": "opt_out",
+        "urgent": false,
+        "uncertain": false,
+        "question": null
+      },
+      "gemini": {
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 195,
+        "output_tokens": 54
+      },
+      "decision": {
+        "action": "opt_out",
+        "reason": "Future calls blocked. Review the visit without calling.",
+        "refill": "",
+        "human": true,
+        "review": "open"
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks. Let's check the details.",
+        "What is the appliance problem, a nearby landmark and your preferred time (09:00, 11:00, 14:00 or 16:00)? / समस्या, पास की पहचान और समय बताइए।",
+        "Do not call me again",
+        "Future calls blocked. Review the visit without calling.",
+        "Flagged for human review."
+      ],
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "human"
+      ]
+    },
+    {
+      "_id": 124,
+      "run": "d63389cf9006",
+      "customer": 9,
+      "key": "2",
+      "reply": "",
+      "decision": {
+        "action": "cancelled",
+        "reason": "Customer cancelled.",
+        "refill": "C12 gets T3 at 14:00 as the first eligible waiting customer.",
+        "human": false
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "2",
+        "Cancellation requested.",
+        "Customer cancelled."
+      ],
+      "path": [
+        "calling",
+        "decision"
+      ]
+    },
+    {
+      "_id": 125,
+      "run": "d63389cf9006",
+      "customer": 10,
+      "key": "1",
+      "reply": "फ्रिज ठंडा नहीं कर रहा, मंदिर के पास, 4 बजे, जाँच शुल्क कितना है?",
+      "details": {
+        "issue": "फ्रिज ठंडा नहीं कर रहा",
+        "landmark": "मंदिर के पास",
+        "slot": "16:00",
+        "intent": "visit",
+        "urgent": false,
+        "uncertain": false,
+        "question": "जाँच शुल्क कितना है?"
+      },
+      "gemini": {
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 210,
+        "output_tokens": 72
+      },
+      "answer": {
+        "source": "PRICE-1",
+        "answer": "जाँच शुल्क ₹299 है। मरम्मत और पुर्जों का खर्च अलग है।"
+      },
+      "decision": {
+        "action": "confirmed",
+        "reason": "Original visit confirmed with T1 at 16:00.",
+        "refill": "",
+        "human": false
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks. Let's check the details.",
+        "What is the appliance problem, a nearby landmark and your preferred time (09:00, 11:00, 14:00 or 16:00)? / समस्या, पास की पहचान और समय बताइए।",
+        "फ्रिज ठंडा नहीं कर रहा, मंदिर के पास, 4 बजे, जाँच शुल्क कितना है?",
+        "जाँच शुल्क ₹299 है। मरम्मत और पुर्जों का खर्च अलग है।",
+        "Original visit confirmed with T1 at 16:00."
+      ],
+      "path": [
+        "calling",
+        "detail",
+        "rag",
+        "decision"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "_id": 126,
+      "run": "c17e8fc85a1d",
+      "customer": 1,
+      "key": "3",
+      "reply": "My fridge isn't cooling. Please come at 4 pm near the blue water tower.",
+      "details": {
+        "issue": "isn't cooling",
+        "landmark": "blue water tower",
+        "slot": "16:00",
+        "intent": "visit",
+        "urgent": false,
+        "uncertain": false,
+        "question": null
+      },
+      "gemini": {
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 209,
+        "output_tokens": 64
+      },
+      "decision": {
+        "action": "rescheduled",
+        "reason": "Requested time available with T2 at 16:00.",
+        "refill": "C11 gets T1 at 09:00 as the first eligible waiting customer.",
+        "human": false
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "3",
+        "Let's find another time.",
+        "What is the appliance problem, a nearby landmark and your preferred time (09:00, 11:00, 14:00 or 16:00)? / समस्या, पास की पहचान और समय बताइए।",
+        "My fridge isn't cooling. Please come at 4 pm near the blue water tower.",
+        "Requested time available with T2 at 16:00."
+      ],
+      "path": [
+        "calling",
+        "detail",
+        "decision"
+      ]
+    },
+    {
+      "_id": 127,
+      "run": "df1008ecc73f",
+      "customer": 1,
+      "key": "1",
+      "reply": "वॉशिंग मशीन से धुआँ निकल रहा है, नीले गेट के पास, सुबह 9 बजे।",
+      "details": {
+        "issue": "वॉशिंग मशीन से धुआँ निकल रहा है",
+        "landmark": "नीले गेट",
+        "slot": "09:00",
+        "intent": "visit",
+        "urgent": true,
+        "uncertain": false,
+        "question": null
+      },
+      "gemini": {
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 212,
+        "output_tokens": 70
+      },
+      "decision": {
+        "action": "handoff",
+        "reason": "Urgent appliance hazard reported. Escalate immediately.",
+        "refill": "",
+        "human": true,
+        "review": "open"
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thanks. Let's check the details.",
+        "What is the appliance problem, a nearby landmark and your preferred time (09:00, 11:00, 14:00 or 16:00)? / समस्या, पास की पहचान और समय बताइए।",
+        "वॉशिंग मशीन से धुआँ निकल रहा है, नीले गेट के पास, सुबह 9 बजे।",
+        "Urgent appliance hazard reported. Escalate immediately.",
+        "Flagged for human review."
+      ],
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "human"
+      ]
+    }
+  ],
+  "schedule": [
+    [
+      "T1",
+      "16:00",
+      "C10"
+    ],
+    [
+      "T3",
+      "09:00",
+      "C11"
+    ],
+    [
+      "T3",
+      "14:00",
+      "C12"
+    ]
+  ],
+  "attempts": 9,
+  "failure": null
+}

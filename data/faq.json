@@ -1,0 +1,14 @@
+[
+  {
+    "source": "FAQ-1",
+    "phrases": ["what should i bring", "which documents", "क्या दिखाना", "कौन से कागज"],
+    "en": "Please keep your booking ID and appliance model number handy.",
+    "hi": "बुकिंग आईडी और उपकरण का मॉडल नंबर तैयार रखें।"
+  },
+  {
+    "source": "FAQ-2",
+    "phrases": ["payment methods", "how can i pay", "accept upi", "भुगतान कैसे"],
+    "en": "We accept cash or UPI after the visit.",
+    "hi": "विज़िट के बाद नकद या यूपीआई से भुगतान कर सकते हैं।"
+  }
+]
