@@ -20,7 +20,7 @@
 | Flow diagram and one-page integration proposal | Ready | docs/flow.pdf and docs/integration.pdf |
 | Two LangSmith traces | Verified privately | Separate offline success and injected failure. Gemini tracing stayed disabled |
 | Repository, setup, architecture and review | Ready locally | README.md and docs/review.md |
-| Three-minute recording | Pending Samarth | Use docs/demo.md after rehearsal. Check the duration and audio |
-| External review access, sharing and submission | Pending approval | Decide how the reviewer may view the two traces. No repository push, email or submission has been made |
+| Three-minute recording | Recorded (author-reported) | Provided separately; check playback and duration |
+| External review access, sharing and submission | Repository published; submission pending | Provide the video and two private LangSmith trace links directly to the reviewer. Do not publish trace URLs or credentials in the repository |
 
 Before the review, open the source in an IDE and explain the eight decisions in your own words. Check especially why a full request preserves the earlier slot, why an opt-out does not cancel a booking, and how the race test proves a database guarantee.
